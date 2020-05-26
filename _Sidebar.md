@@ -8,7 +8,7 @@
 * Jerky
 * Gunpowder
 
-##Sulphur
+## Sulphur
 * Salt Ore
 * Sulphur Blocks
 * Sulphur Stones
