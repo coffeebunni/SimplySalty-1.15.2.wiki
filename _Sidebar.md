@@ -3,9 +3,9 @@
 **Core Features**
 
   Salt
-# Salt Blocks
-## Salt Stones
-   Salted Foods
+//Salt Blocks
+//Salt Stones
+//Salted Foods
      Jerky
     Gunpowder
 
