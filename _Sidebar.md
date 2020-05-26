@@ -8,8 +8,8 @@
 * [Gunpowder](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Salt#gunpowder)
 
 ## [Sulphur](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur)
-* Salt Ore
-* Sulphur Blocks
-* Sulphur Chunks
-* Sulphur Lantern
-* Fertile Soil
+* [Salt Ore](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur#sulphur-ore)
+* [Sulphur Blocks](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur#sulphur-blocks)
+* [Sulphur Chunks](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur#sulphur-chunks)
+* [Sulphur Lantern](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur#sulphur-lantern)
+* [Fertile Soil](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur#fertile-soil)
