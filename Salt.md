@@ -3,5 +3,5 @@ Salt can be acquired from Salt Ores that spawn naturally throughout your world. 
 * Salt Ores
 * Salt Blocks
 * Salt Stones
-* Gunpowder
 * Jerky
+* Gunpowder
