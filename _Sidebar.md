@@ -1,7 +1,7 @@
 # [Home](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki)
 
 ## [Salt](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Salt)
-* Salt Ore
+* [Salt Ore](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Salt#salt-ore)
 * Salt Blocks
 * Salt Stones
 * Salted Foods
