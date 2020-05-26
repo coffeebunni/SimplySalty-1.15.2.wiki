@@ -1,13 +1,12 @@
-* [Home](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki)
+# * [Home](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki)
 
-Salt
-
-*[Salt Ore]
-*[Salt Blocks]
-*[Salt Stones]
-*[Salted Foods]
-*[Jerky]
-*[Gunpowder]
+## Salt
+* [Salt Ore]
+* [Salt Blocks]
+* [Salt Stones]
+* [Salted Foods]
+* [Jerky]
+* [Gunpowder]
 
 Sulphur
   Salt Ore
