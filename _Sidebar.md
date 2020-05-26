@@ -1,6 +1,6 @@
 # [Home](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki)
 
-## Salt
+## [Salt](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Salt)
 * Salt Ore
 * Salt Blocks
 * Salt Stones
@@ -8,7 +8,7 @@
 * Jerky
 * Gunpowder
 
-## Sulphur
+## [Sulphur](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki/Sulphur)
 * Salt Ore
 * Sulphur Blocks
 * Sulphur Stones
