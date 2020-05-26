@@ -1,0 +1,5 @@
+Welcome to the SimplySalty-1.15.2 wiki! Here you will find out about all the details on the features of this mod.
+
+**Core Features**
+* Salt
+* Sulphur
