@@ -1,4 +1,10 @@
-Home
+**Home**
 
-* Salt
-* Sulphur
+**Core Features**
+
+  Salt
+    * Salt Blocks
+    * Salted Foods
+    * Jerky
+
+  Sulphur
